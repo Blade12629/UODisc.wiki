@@ -25,6 +25,7 @@ Installation:
 8. Go into Config/Discord.cfg and set your values
 
 - GuildId is your discord server id
+- CommandChannelId is currently required but bypassed when your AccessLevel is higher than VIP
 
 ![4](https://user-images.githubusercontent.com/7561197/114487511-03143d80-9c10-11eb-87ad-c6c911a5d44c.PNG)
 
