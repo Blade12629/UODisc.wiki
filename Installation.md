@@ -24,6 +24,8 @@ Installation:
 7. Stop the server
 8. Go into Config/Discord.cfg and set your values
 
+- GuildId is your discord server id
+
 ![4](https://user-images.githubusercontent.com/7561197/114487511-03143d80-9c10-11eb-87ad-c6c911a5d44c.PNG)
 
 9. Done, if you did everything right it should now look like this:
