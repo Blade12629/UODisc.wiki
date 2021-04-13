@@ -20,10 +20,10 @@ There are 3 types of commands:
 
 | Type | Access Level | Command | Description | Usage | Usage 2 | Usage 3 |
 | --- | --- | --- | --- | --- | --- | --- |
-| None | Player | help | Displays a command list or infos about a specific command | help [page] | help <command>
+| None | Player | help | Displays a command list or infos about a specific command | help [page] | help \<command>
 | None | Player | LinkAccount | Links the current discord account with your ingame account | LinkAccount |
 | None | GameMaster | SaveWorld | Saves the world | SaveWorld |
-| None | GameMaster | WorldMessage | Sends a world message | WorldMessage <hue> <hideUsername> <world message> |
+| None | GameMaster | WorldMessage | Sends a world message | WorldMessage \<hue> \<hideUsername> \<world message> |
 
 ---
 ## Custom Commands
