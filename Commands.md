@@ -24,3 +24,10 @@ There are 3 types of commands:
 | None | Player | LinkAccount | Links the current discord account with your ingame account | LinkAccount |
 | None | GameMaster | SaveWorld | Saves the world | SaveWorld |
 | None | GameMaster | WorldMessage | Sends a world message | WorldMessage <hue> <hideUsername> <world message> |
+
+---
+## Custom Commands
+
+Check the examples in Skyfly/UODisc/Commands and refer to this wiki: https://dsharpplus.github.io/index.html
+
+A real tutorial will be here one day
