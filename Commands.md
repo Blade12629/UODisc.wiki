@@ -1,14 +1,26 @@
-\< > = required
+## Access Level
+In order to get your access level you have to link your discord account with your uo account (LinkAccount command)
+Once your account is linked you will have the same access level as your uo account
 
-[ ] = optional
+---
+## Type
+There are 3 types of commands:
 
-/ = choose between
+- None (Can be used in public chats and DMs)
+- Private (Can only be used in DMs)
+- Public (Can only be used in public chats)
 
-!! !! = atleast one marked parameter required
+---
+## Commands
 
-| Access Level | Command | Description | Usage | Usage 2 | Usage 3 |
-| --- | --- | --- | --- | --- | --- |
-| Player | help | Displays a command list or infos about a specific command | help [page] | help <command>
-| Player | LinkAccount | Links the current discord account with your ingame account | LinkAccount |
-| GameMaster | SaveWorld | Saves the world | SaveWorld |
-| GameMaster | WorldMessage | Sends a world message | WorldMessage <hue> <hideUsername> <world message> |
+- ‎< > = required
+- ‎[ ] = optional
+- / = choose between
+- !! !! = atleast one marked parameter required
+
+| Type | Access Level | Command | Description | Usage | Usage 2 | Usage 3 |
+| --- | --- | --- | --- | --- | --- | --- |
+| None | Player | help | Displays a command list or infos about a specific command | help [page] | help <command>
+| None | Player | LinkAccount | Links the current discord account with your ingame account | LinkAccount |
+| None | GameMaster | SaveWorld | Saves the world | SaveWorld |
+| None | GameMaster | WorldMessage | Sends a world message | WorldMessage <hue> <hideUsername> <world message> |
