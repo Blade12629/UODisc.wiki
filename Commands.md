@@ -16,12 +16,15 @@ There are 3 types of commands:
 - ‎< > = required
 - ‎[ ] = optional
 - / = choose between
-- !! !! = atleast one marked parameter required
+- Text with spaces needs to be inside: " "
 
 | Type | Access Level | Command | Description | Usage | Usage 2 | Usage 3 |
 | --- | --- | --- | --- | --- | --- | --- |
 | None | Player | help | Displays a command list or infos about a specific command | help [page] | help \<command>
 | None | Player | LinkAccount | Links the current discord account with your ingame account | LinkAccount |
+| None | Counselor | OnlinePlayers | Displays a list of players currently online | OnlinePlayer [page] |
+| None | GameMaster | BanPlayer | Bans a specific player | BanPlayer \<player> [reason] |
+| None | GameMaster | KickPlayer | Kicks a specific player | KickPlayer \<player> [reason] |
 | None | GameMaster | SaveWorld | Saves the world | SaveWorld |
 | None | GameMaster | WorldMessage | Sends a world message | WorldMessage \<hue> \<hideUsername> \<world message> |
 
