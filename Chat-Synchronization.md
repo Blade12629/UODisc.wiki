@@ -1,6 +1,10 @@
 Currently it is only supported to synchronize chats one-way (Ingame -> Discord)
 
 ---
+
+In the next update Chat Sync classes will be removed and instead there will be a new and way simpler way to send message to discord
+
+---
 ## Usage
 
 In order to use any chat synchronization you will need to add it in ``UODisc/Chats/ChatSyncs.cs`` to ``GetDefaultChatSyncs()``.
