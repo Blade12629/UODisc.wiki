@@ -1,3 +1,4 @@
+Config file name: Discord.cfg
 
 | Type | Key | Default | Description |
 | --- | --- | --- | --- |
