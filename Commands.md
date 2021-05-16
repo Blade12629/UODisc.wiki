@@ -21,7 +21,10 @@ There are 3 types of commands:
 | Type | Access Level | Command | Description | Usage | Usage 2 | Usage 3 |
 | --- | --- | --- | --- | --- | --- | --- |
 | None | Player | help | Displays a command list or infos about a specific command | help [page] | help \<command>
+| Private | Player | CreateAccount | Creates a new account | CreateAccount \<username> \<password> |
+| Private | Player | SetPassword | Sets your password | SetPassword \<password> | SetPassword \<account> \<password> |
 | None | Player | LinkAccount | Links the current discord account with your ingame account | LinkAccount |
+| None | Player | SelectCharacter | Selects as which character you want to be shown | SelectCharacter \<player> |
 | None | Counselor | OnlinePlayers | Displays a list of players currently online | OnlinePlayer [page] |
 | None | GameMaster | BanPlayer | Bans a specific player | BanPlayer \<player> [reason] |
 | None | GameMaster | KickPlayer | Kicks a specific player | KickPlayer \<player> [reason] |
