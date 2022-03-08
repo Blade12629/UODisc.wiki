@@ -24,7 +24,7 @@ Installation:
 7. Stop the server
 8. Go into Config/Discord.cfg and set your values
 
-- Token is your discord bot token which you can find at https://discord.com/developers/applications/YourBotApplicationId/bot
+- Token is your discord bot token which you can find at https://discord.com/developers/applications/YourBotApplicationId/bot (either grab it from an existing bot user/application or generate a new one)
 - GuildId is your discord server id
 - CommandChannelId is currently required but bypassed when your AccessLevel is higher than VIP
 
