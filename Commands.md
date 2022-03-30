@@ -1,4 +1,4 @@
-All commands run on a diffrent thread than the servuo thread
+All commands run on a diffrent thread than the servuo (core) thread
 
 ## Access Level
 In order to get your access level you have to link your discord account with your uo account (LinkAccount command)
