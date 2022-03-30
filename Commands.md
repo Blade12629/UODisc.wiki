@@ -1,3 +1,5 @@
+All commands run on a diffrent thread than the servuo thread
+
 ## Access Level
 In order to get your access level you have to link your discord account with your uo account (LinkAccount command)
 Once your account is linked you will have the same access level as your uo account
