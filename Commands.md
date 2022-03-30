@@ -37,5 +37,3 @@ There are 3 types of commands:
 ## Custom Commands
 
 Check the examples in Skyfly/UODisc/Commands and refer to this wiki: https://dsharpplus.github.io/index.html
-
-A real tutorial will be here one day
